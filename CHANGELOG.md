@@ -4,6 +4,14 @@ All important changes to trim are in this file. The format is from [Keep a Chang
 
 ## [Unreleased]
 
+### Added
+
+- `just check` again. It runs `just test`, because the tests are fast.
+
+### Changed
+
+- The README is for users. The toolchain, the `just` recipes, the release and the benchmark are in `DEVELOPING.md`.
+
 ## [0.2.0] - 2026-11-28
 
 ### Added

@@ -6,6 +6,7 @@ You can help with bug reports, feature requests, pull requests and documentation
 - Send a pull request to fix a bug or to add a feature.
 - Write each commit message as a [Conventional Commit](https://www.conventionalcommits.org/).
 - Send improvements to the documentation as pull requests.
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Report security problems privately. See [SECURITY.md](SECURITY.md).
 - When you contribute, you confirm that you have the right to license your contribution under the project [licence](LICENSE).
 
